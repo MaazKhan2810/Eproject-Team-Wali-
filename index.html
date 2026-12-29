@@ -1,0 +1,790 @@
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description"
+        content="Alpine Ascents — explore mountaineering history, techniques, safety, records and mountain adventures.">
+    <title>Alpine Ascents</title>
+
+    <!-- BOOTSTRAP CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+
+    <!-- FONT AWESOME -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+
+    <!-- FANCYBOX CSS -->
+<link
+  rel="stylesheet"
+  href="https://cdn.jsdelivr.net/npm/@fancyapps/ui@6.1/dist/fancybox/fancybox.css"
+/>
+
+    <!-- GOOGLE FONTS -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@600;700;800&display=swap"
+        rel="stylesheet">
+
+    <link rel="stylesheet" href="website.css">
+</head>
+
+<body>
+
+    <!-- NAVBAR -->
+    <header>
+        <nav class="navbar navbar-expand-lg navbar-dark fixed-top main-navbar">
+            <div class="container">
+                <a class="navbar-brand Name" href="#home"><i class="fa-solid fa-mountain-sun me-2"></i>
+                    Alpine <span> Ascents</span>
+                </a>
+
+                <button class="navbar-toggler" type="button" data-bs-toggle="collapse"
+                    data-bs-target="#navbarSupportedContent" aria-controls="navbarSupportedContent"
+                    aria-expanded="false" aria-label="Toggle navigation">
+                    <span class="navbar-toggler-icon"></span>
+                </button>
+
+                <div class="collapse navbar-collapse" id="navbarSupportedContent">
+                    <ul class="navbar-nav ms-auto">
+                        <li class="nav-item"><a class="nav-link " href="#home">Home</a></li>
+                        <li class="nav-item"><a class="nav-link" href="#about">About</a></li>
+                        <li class="nav-item"><a class="nav-link" href="#learn">Explore</a></li>
+                        <li class="nav-item"><a class="nav-link" href="#records">Records</a></li>
+                        <li class="nav-item"><a class="nav-link" href="#clubs">Clubs</a></li>
+                        <li class="nav-item"><a class="nav-link" href="#gallery">Gallery</a></li>
+                        <li class="nav-item"><a class="nav-link" href="#updates">Updates</a></li>
+                        <li class="nav-item"><a class="nav-link" href="#contact">Contact</a></li>
+                    </ul>
+
+                </div>
+            </div>
+        </nav>
+    </header>
+    <main>
+            <section class="hero-section vh-100 d-flex align-items-center position-relative overflow-hidden" id="home">
+
+    <video class="position-absolute top-0 start-0 w-100 h-100" style="object-fit: cover; z-index: 0;" autoplay loop muted playsinline>
+        <source src="https://americanalpineclub.org/wp-content/uploads/2026/09/Homepage.mp4" type="video/mp4">
+    </video>
+
+    <div class="position-absolute top-0 start-0 w-100 h-100" style="background: rgba(0, 0, 0, 0.4); z-index: 1;"></div>
+
+    <div class="container hero-content px-4 text-start text-white position-relative" style="z-index: 2;">
+        <h1 class="display-3 display-md-2 fw-bold" style="font-size: clamp(2.5rem, 7vw, 5rem);">Beyond the<br><span>ordinary.</span></h1>
+        <p class="hero-text col-12 col-md-9 col-lg-7 col-xl-6" style="font-size: clamp(1rem, 2vw, 1.4rem);">Discover the world of mountaineering — its
+            legendary peaks, powerful stories, essential skills and the spirit of exploration.</p>
+        <div class="d-flex gap-3">
+            <a href="#learn" class="btn mountain-btn">Explore the world <i
+                    class="fa-solid fa-arrow-right ms-2"></i></a>
+        </div>
+    </div>
+</main>
+</section>
+
+        <!-- INTRO -->
+        <section class="section-padding " id="about">
+            <div class="container">
+                <div class="row align-items-center g-5">
+                    <div class="col-lg-6">
+                        <div class="about-image-wrap">
+                            <img src="/Images/about.jpeg"
+                                alt="Towering mountain peaks">
+                        </div>
+                    </div>
+                    <div class="col-lg-6">
+                        <p>A WORLD OF ADVENTURE</p>
+                        <h2 class="section-title">What is <span class="mountaineering">mountaineering?</span> </h2>
+                        <p class="section-text">Mountaineering is the sport and practice of climbing mountains. It
+                            combines physical fitness, route planning, technical skills, teamwork and sound decisions in
+                            challenging natural environments.</p>
+                        <p class="section-text">Every mountain brings a different challenge. Weather, altitude, terrain
+                            and changing conditions make preparation and safety essential. The goal is not only to reach
+                            the summit, but to return safely.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- LEARNING CARDS -->
+        <section class="section-padding" id="learn">
+            <div class="container">
+                <div class="section-heading text-center">
+                    <h2 class="section-title">Explore the <span class="mountaineering">mountain world</span></h2>
+                    <p class="section-subtitle">Build your knowledge before you take your first step uphill.</p>
+                </div>
+                <div class="row g-4">
+                    <div class="col-sm-6 col-lg-4">
+                        <article class="topic-card rounded">
+                            <img src="https://images.unsplash.com/photo-1776011469177-5bcc83f23501?w=600&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=NHwxMjA3fDA%3D"
+                                alt="Snow-covered mountain under stars">
+                            <div class="topic-content"><span class="topic-number">01 / HISTORY</span>
+                                <h3>From exploration to adventure</h3>
+                                <p>Discover how early mountain exploration developed into modern mountaineering and
+                                    organized expeditions.</p><a href="#history" class="card-link">Read history <i
+                                        class="fa-solid fa-arrow-right"></i></a>
+                            </div>
+                        </article>
+                    </div>
+                    <div class="col-sm-6 col-lg-4">
+                        <article class="topic-card rounded">
+                            <img src="https://plus.unsplash.com/premium_photo-1664297621423-c00bece36de4?w=600&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=NHwxMjA3fDA%3D"
+                                alt="Rocky mountain climbing route">
+                            <div class="topic-content"><span class="topic-number">02 / TYPES & STYLES</span>
+                                <h3>Choose your climbing style</h3>
+                                <p>Learn about alpine climbing, rock climbing, ice climbing, trekking and
+                                    expedition-style ascents.</p><a href="#styles" class="card-link">Explore styles <i
+                                        class="fa-solid fa-arrow-right"></i></a>
+                            </div>
+                        </article>
+                    </div>
+                    <div class="col-sm-6 col-lg-4">
+                        <article class="topic-card rounded">
+                            <img src="https://plus.unsplash.com/premium_photo-1661962674032-fff6610bdcd2?w=600&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=NHwxMjA3fDA%3D"
+                                alt="Climber on a steep mountain">
+                            <div class="topic-content"><span class="topic-number">03 / TECHNIQUES</span>
+                                <h3>Skills for the ascent</h3>
+                                <p>Understand route finding, rope systems, movement skills, equipment checks and
+                                    expedition planning.</p><a href="#techniques" class="card-link">Learn techniques <i
+                                        class="fa-solid fa-arrow-right"></i></a>
+                            </div>
+                        </article>
+                    </div>
+                    <div class="col-sm-6 col-lg-4">
+                        <article class="topic-card rounded">
+                            <img src="https://images.unsplash.com/photo-1747106110394-62ca0ad6a335?w=600&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=NHwxMjA3fDA%3D"
+                                alt="Mountain tent at a campsite">
+                            <div class="topic-content"><span class="topic-number">04 / SHELTERING</span>
+                                <h3>Rest well in the wild</h3>
+                                <p>Explore tents, bivouacs, base camps, campsite selection and ways to protect yourself
+                                    from exposure.</p><a href="#sheltering" class="card-link">Explore sheltering <i
+                                        class="fa-solid fa-arrow-right"></i></a>
+                            </div>
+                        </article>
+                    </div>
+                    <div class="col-sm-6 col-lg-4">
+                        <article class="topic-card rounded">
+                            <img src="https://images.unsplash.com/photo-1524849954958-f4e5fa0d4c11?w=600&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=NHwxMjA3fDA%3D"
+                                alt="High mountain landscape">
+                            <div class="topic-content"><span class="topic-number">05 / HAZARDS</span>
+                                <h3>Know the risks</h3>
+                                <p>Understand altitude illness, avalanches, falling rocks, crevasses and rapidly
+                                    changing weather.</p><a href="#hazards" class="card-link">Know the hazards <i
+                                        class="fa-solid fa-arrow-right"></i></a>
+                            </div>
+                        </article>
+                    </div>
+                    <div class="col-sm-6 col-lg-4">
+                        <article class="topic-card rounded">
+                            <img src="https://plus.unsplash.com/premium_photo-1683306662848-5f623089e6d4?w=600&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=NHwxMjA3fDA%3D"
+                                alt="Mountain range at sunrise">
+                            <div class="topic-content"><span class="topic-number">06 OUTDOOR ACTIVITIES / CAMPING</span>
+                                <h3>Camping </h3>
+                                <p>Discover the joy of camping. Get close to nature, explore scenic spots, and enjoy the
+                                    great outdoors.</p><a href="#camping" class="card-link">Camping Tips <i
+                                        class="fa-solid fa-arrow-right"></i></a>
+                            </div>
+                        </article>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- DETAILS -->
+        <section class="section-padding" id="history">
+            <div class="container">
+                <div class="row g-5 align-items-center">
+                    <div class="col-lg-6">
+                        <p>01 / THE STORY SO FAR</p>
+                        <h2 class="section-title">A brief history of <span class="mountaineering"> mountaineering</span>
+                        </h2>
+                        <p class="section-text">Mountains were crossed for travel, trade and local needs long before
+                            climbing became a recreational pursuit. During the eighteenth and nineteenth centuries,
+                            scientific curiosity and exploration helped shape mountaineering as a recognized activity.
+                        </p>
+                        <p class="section-text">The first ascent of Mont Blanc in 1786 is often treated as a landmark in
+                            the development of modern mountaineering. Since then, climbers have developed new equipment,
+                            techniques and approaches to high-altitude expeditions.</p>
+                    </div>
+                   <div class="col-lg-6"><img src="/Images/Vintage Mountaineering Expedition.png" class="img-fluid  rounded" style="height: 500px;" alt=""></div>
+                </div>
+            </div>
+            </div>
+        </section>
+
+        <section class="detail-band" id="styles">
+            <div class="container">
+                <div class="section-heading text-center text-light">
+                    <p>02 / TYPES & STYLES </p>
+                    <h2 class="section-title text-white">Different paths to <span class="mountaineering"> the
+                            summit</span></h2>
+                </div>
+                <div class="row g-3">
+                    <div class="col-md-6 col-lg-3">
+                        <div class="style-box"><i class="fa-solid fa-mountain"></i>
+                            <h3>Alpine climbing</h3>
+                            <p>Climbing in mountain terrain that may involve rock, snow and ice, often in a single
+                                route.</p>
+                        </div>
+                    </div>
+                    <div class="col-md-6 col-lg-3">
+                        <div class="style-box"><i class="fa-solid fa-person-hiking"></i>
+                            <h3>Mountaineering trekking</h3>
+                            <p>Multi-day travel on mountain trails, sometimes reaching high-altitude regions.</p>
+                        </div>
+                    </div>
+                    <div class="col-md-6 col-lg-3">
+                        <div class="style-box"><i class="fa-solid fa-hand-rock"></i>
+                            <h3>Rock climbing</h3>
+                            <p>Ascending rock faces using climbing movement, protection and rope systems.</p>
+                        </div>
+                    </div>
+                    <div class="col-md-6 col-lg-3">
+                        <div class="style-box"><i class="fa-solid fa-snowflake"></i>
+                            <h3>Ice climbing</h3>
+                            <p>Climbing frozen waterfalls or ice-covered mountain terrain with specialist equipment.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="section-padding" id="techniques">
+            <div class="container">
+                <div class="section-heading">
+                    <p>03 / TECHNIQUES</p>
+                    <h2 class="section-title">Good technique begins with <span class="mountaineering"> good preparation
+                        </span></h2>
+                </div>
+                <div class="row g-4">
+                    <div class="col-md-6 col-lg-3">
+                        <div class="info-card"><span>01</span>
+                            <h3>Route planning</h3>
+                            <p>Study maps, terrain, weather forecasts, escape routes and expected travel times before
+                                departure.</p>
+                        </div>
+                    </div>
+                    <div class="col-md-6 col-lg-3">
+                        <div class="info-card"><span>02</span>
+                            <h3>Rope skills</h3>
+                            <p>Learn knots, belaying, harness use and team rope procedures from a qualified instructor.
+                            </p>
+                        </div>
+                    </div>
+                    <div class="col-md-6 col-lg-3">
+                        <div class="info-card"><span>03</span>
+                            <h3>Navigation</h3>
+                            <p>Practice map, compass and GPS use. Do not rely on a phone signal in remote terrain.</p>
+                        </div>
+                    </div>
+                    <div class="col-md-6 col-lg-3">
+                        <div class="info-card"><span>04</span>
+                            <h3>Fitness & pacing</h3>
+                            <p>Build endurance gradually, stay hydrated and maintain a pace that suits the whole team.
+                            </p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="shelter-section" id="sheltering">
+            <div class="container">
+                <div class="row align-items-center g-5">
+                    <div class="col-lg-6">
+                        <img class="wide-photo"
+                            src="https://images.unsplash.com/photo-1478131143081-80f7f84ca84d?auto=format&fit=crop&w=1100&q=85"
+                            alt="Tent in a mountain campsite">
+                    </div>
+                    <div class="col-lg-6">
+                        <p>04 / SHELTERING</p>
+                        <h2 class="section-title">A safe place to <span class="mountaineering"> recharge </span></h2>
+                        <p class="section-text">Shelter protects climbers from wind, rain, snow and cold. The right
+                            option depends on the route, season, altitude and expedition plan.</p>
+                        <ul class="check-list">
+                            <li><i class="fa-solid fa-check"></i> Choose a stable site away from avalanche paths and
+                                rockfall zones.</li>
+                            <li><i class="fa-solid fa-check"></i> Use a suitable tent and sleeping system for expected
+                                conditions.</li>
+                            <li><i class="fa-solid fa-check"></i> Keep food, water and essential equipment protected.
+                            </li>
+                            <li><i class="fa-solid fa-check"></i> Follow local rules and leave the campsite clean.</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- HAZARDS -->
+        <section class="section-padding soft-section" id="hazards">
+            <div class="container">
+                <div class="section-heading text-center">
+                    <p>05 / HAZARDS & SAFETY</p>
+                    <h2 class="section-title">Respect the mountain. <span class="mountaineering"> Understand the
+                            risks.</span></h2>
+                    <p class="section-subtitle">Mountain conditions can change quickly. Training, preparation and
+                        conservative decisions matter.</p>
+                </div>
+                <div class="row g-4">
+                    <div class="col-md-6 col-lg-3">
+                        <div class="hazard-card"><i class="fa-solid fa-wind"></i>
+                            <h3>Severe weather</h3>
+                            <p>Storms, strong winds, lightning and sudden temperature drops can make travel dangerous.
+                            </p>
+                        </div>
+                    </div>
+                    <div class="col-md-6 col-lg-3">
+                        <div class="hazard-card"><i class="fa-solid fa-mountain-sun"></i>
+                            <h3>Avalanches</h3>
+                            <p>Snowpack can release on steep slopes. Check local avalanche forecasts and obtain
+                                specialist training.</p>
+                        </div>
+                    </div>
+                    <div class="col-md-6 col-lg-3">
+                        <div class="hazard-card"><i class="fa-solid fa-heart-pulse"></i>
+                            <h3>Altitude illness</h3>
+                            <p>Headache, nausea and unusual fatigue can be warning signs. Ascend gradually and never
+                                ignore symptoms.</p>
+                        </div>
+                    </div>
+                    <div class="col-md-6 col-lg-3">
+                        <div class="hazard-card"><i class="fa-solid fa-person-falling"></i>
+                            <h3>Falls & rockfall</h3>
+                            <p>Loose terrain, ice and exposed routes require appropriate protection and experienced
+                                supervision.</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="safety-note mt-4"><i class="fa-solid fa-triangle-exclamation"></i>
+                    <p><strong>Important:</strong> This website is educational and is not a substitute for professional
+                        instruction, local conditions reports or an expedition leader's advice. Do not attempt technical
+                        climbs without appropriate training and equipment.</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- RECORDS -->
+        <section class="section-padding records-section" id="records">
+            <div class="container">
+                <div class="section-heading text-center">
+                    <p class="eyebrow">MILESTONES THAT INSPIRE</p>
+                    <h2 class="section-title">Mountaineering <span class="mountaineering"> records </span></h2>
+                    <p class="section-subtitle">A few remarkable facts and milestones from the history of climbing.</p>
+                </div>
+                <div class="row g-4">
+                    <div class="col-sm-6 col-lg-3 ">
+                        <div class="record-card"><img
+                                src="https://images.unsplash.com/photo-1540979388789-6cee28a1cdc9?auto=format&fit=crop&w=700&q=80"
+                                alt="Mount Everest">
+                            <div><span>WORLD'S HIGHEST</span>
+                                <h3>Mount Everest</h3><strong>8,848.86 m</strong>
+                                <p>Highest mountain above sea level, in the Himalayas.</p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-sm-6 col-lg-3">
+                        <div class="record-card"><img
+                                src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQV7pFtsb2XJ99omGeW38qCvkLlhlGHXqDLC6A9RB8Dsw&s=10"
+                                alt="Himalayan mountain">
+                            <div><span>FIRST CONFIRMED ASCENT</span>
+                                <h3>Everest, 1953</h3><strong>Hillary & Norgay</strong>
+                                <p>Edmund Hillary and Tenzing Norgay reached the summit.</p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-sm-6 col-lg-3">
+                        <div class="record-card"><img
+                                src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQnDJPL5y3CG_8QdUknTJ7aMsbNhNRQDG-a9EXKe6BLlguFhE5yzg4g83BB&s=10"
+                                alt="Mountain summit">
+                            <div><span>FIRST WOMAN ON EVEREST</span>
+                                <h3>Junko Tabei</h3><strong>1975</strong>
+                                <p>The Japanese mountaineer became the first woman to summit Everest.</p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-sm-6 col-lg-3">
+                        <div class="record-card"><img src="/Images/seven_summits_small.jpg" class="w-100 object-fit-cover" style="height: 180px;">
+                            <div><span>SEVEN SUMMITS</span>
+                                <h3>Seven continents</h3><strong>7 highest peaks</strong>
+                                <p>A mountaineering challenge to climb the highest peak on each continent.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <p class="source-note">Note: The Seven Summits list can vary depending on the continental boundary
+                    definition used.</p>
+            </div>
+        </section>
+
+        <!-- CLUBS AND MAP -->
+        <section class="section-padding " id="clubs">
+            <div class="container">
+                <div class="section-heading">
+                    <p>FIND YOUR COMMUNITY</p>
+                    <h2 class="section-title">Clubs, organizations <span class="mountaineering">& locations</span></h2>
+                    <p class="section-subtitle">Connect with established mountaineering communities and check their
+                        official information before joining an activity.</p>
+                </div>
+                <div class="row g-4">
+                    <div class="col-lg-5">
+                        <div class="club-list">
+                            <a href="https://www.alpine-club.org.uk/" target="_blank" rel="noopener"
+                                class="club-item"><span class="club-icon"><i
+                                        class="fa-solid fa-mountain"></i></span><span><strong>The Alpine
+                                        Club</strong><small>United Kingdom · Mountaineering community</small></span><i
+                                    class="fa-solid fa-arrow-up-right-from-square"></i></a>
+                            <a href="https://americanalpineclub.org/" target="_blank" rel="noopener"
+                                class="club-item"><span class="club-icon"><i
+                                        class="fa-solid fa-compass"></i></span><span><strong>American Alpine
+                                        Club</strong><small>United States · Climbing community and
+                                        resources</small></span><i
+                                    class="fa-solid fa-arrow-up-right-from-square"></i></a>
+                            <a href="https://www.thebmc.co.uk/" target="_blank" rel="noopener" class="club-item"><span
+                                    class="club-icon"><i
+                                        class="fa-solid fa-person-hiking"></i></span><span><strong>British
+                                        Mountaineering Council</strong><small>United Kingdom · Climbing and hill
+                                        walking</small></span><i class="fa-solid fa-arrow-up-right-from-square"></i></a>
+                            <a href="https://www.alpineclubofcanada.ca/" target="_blank" rel="noopener"
+                                class="club-item"><span class="club-icon"><i
+                                        class="fa-solid fa-globe"></i></span><span><strong>Alpine Club of
+                                        Canada</strong><small>Canada · Alpine activities and huts</small></span><i
+                                    class="fa-solid fa-arrow-up-right-from-square"></i></a>
+                        </div>
+                        <p class="map-help mt-3">Select “Find my location” to request your browser location and view it
+                            on the map. Your location is not stored by this website.</p>
+                        <button class="btn mountain-btn" id="locationBtn"><i
+                                class="fa-solid fa-location-crosshairs me-2"></i>Find my location</button>
+                        <p id="locationMessage" class="location-message" aria-live="polite">Location has not been
+                            requested.</p>
+                    </div>
+                    <div class="col-lg-7">
+                        <div class="map-frame">
+                            <iframe id="mountainMap" title="Map showing a mountain region"
+                                src="https://www.google.com/maps?q=Himalayas&output=embed" loading="lazy"
+                                referrerpolicy="no-referrer-when-downgrade" allowfullscreen></iframe>
+                        </div>
+                        <p class="map-caption"><i class="fa-solid fa-map-location-dot"></i> Map preview: Himalayan
+                            mountain region. Use the location button to show your approximate browser-provided position.
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- SUCCESS STORIES -->
+        <section class="story-section">
+            <div class="container">
+                <div class="row align-items-center g-5">
+                    <div class="col-lg-7">
+                        <p class=" text-white-50">THE SPIRIT OF THE CLIMB</p>
+                        <h2>Every summit begins<br>with a <span> first step.</span></h2>
+                        <p>Behind every expedition are preparation, teamwork, patience and respect for nature. Learn
+                            from experienced climbers, celebrate responsible achievements and remember that turning back
+                            can be the strongest decision.</p>
+                    </div>
+                    <div class="col-lg-5">
+                        <div class="story-quote"><i class="fa-solid fa-quote-left"></i>
+                            <blockquote>“The mountains are not fair or unfair, they are just dangerous.”</blockquote>
+                            <span>— Reinhold Messner</span><small>Featured mountaineering reflection</small>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- GALLERY -->
+       <section class="section-padding" id="gallery">
+  <div class="container">
+    <div class="section-heading text-center">
+      <p class="eyebrow">MOMENTS FROM THE MOUNTAINS</p>
+      <h2 class="section-title">The mountain <span class="mountaineering">gallery</span></h2>
+      <p class="section-subtitle">A visual collection of peaks, trails, camps and climbing landscapes.</p>
+    </div>
+
+    <div class="row row-cols-2 row-cols-lg-4 g-3">
+      <div class="gallery col">
+        <a href="https://images.unsplash.com/photo-1615028427098-f2185474eeb3?w=600&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=NHwxMjA3fDA%3D"
+           data-fancybox="gallery" data-caption="Mountain peaks"
+           class="d-block position-relative rounded overflow-hidden">
+          <div class="ratio ratio-4x3">
+            <img src="https://images.unsplash.com/photo-1615028427098-f2185474eeb3?w=600&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=NHwxMjA3fDA%3D"
+                 class="object-fit-cover" alt="Mountain peaks">
+          </div>
+          <span class="position-absolute bottom-0 start-0 w-100 p-2 text-white small bg-dark bg-opacity-50">Mountain peaks</span>
+        </a>
+      </div>
+      <div class=" gallery col">
+        <a href="https://images.unsplash.com/photo-1579106131295-dfab63d39847?w=600&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=NHwxMjA3fDA%3D"
+           data-fancybox="gallery" data-caption="Mountain desert"
+           class="d-block position-relative rounded overflow-hidden">
+          <div class="ratio ratio-4x3">
+            <img src="https://images.unsplash.com/photo-1579106131295-dfab63d39847?w=600&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=NHwxMjA3fDA%3D"
+                 class="object-fit-cover" alt="Mountain desert">
+          </div>
+          <span class="position-absolute bottom-0 start-0 w-100 p-2 text-white small bg-dark bg-opacity-50">Mountain desert</span>
+        </a>
+      </div>
+      <div class="gallery col">
+        <a href="https://images.unsplash.com/photo-1551632811-561732d1e306?w=600&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=NHwxMjA3fDA%3D"
+           data-fancybox="gallery" data-caption="Mountain hiking"
+           class="d-block position-relative rounded overflow-hidden">
+          <div class="ratio ratio-4x3">
+            <img src="https://images.unsplash.com/photo-1551632811-561732d1e306?w=600&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=NHwxMjA3fDA%3D"
+                 class="object-fit-cover" alt="Mountain hiking">
+          </div>
+          <span class="position-absolute bottom-0 start-0 w-100 p-2 text-white small bg-dark bg-opacity-50">Mountain hiking</span>
+        </a>
+      </div>
+<div class=" gallery col">
+        <a href="https://images.unsplash.com/photo-1551524559-8af4e6624178?q=80&w=1026&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=NHwxMjA3fDA%3D"
+           data-fancybox="gallery" data-caption="Mountain sport"
+           class="d-block position-relative rounded overflow-hidden">
+          <div class="ratio ratio-4x3">
+            <img src="https://images.unsplash.com/photo-1551524559-8af4e6624178?q=80&w=1026&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=NHwxMjA3fDA%3D"
+                 class="object-fit-cover" alt="Mountain sport">
+          </div>
+          <span class="position-absolute bottom-0 start-0 w-100 p-2 text-white small bg-dark bg-opacity-50">Mountain sport</span>
+        </a>
+      </div>
+
+        <div class=" gallery col">
+        <a href="https://media.istockphoto.com/id/1232568015/photo/young-man-with-mountain-bike-on-seceda-mountain-peak-at-sunrise-puez-odle-trentino-dolomites.webp?a=1&b=1&s=612x612&w=0&k=20&c=pEf24Z1gwvD7_3ifVrW3wh26DApFwAtjeFXzUQHJ4f0="
+           data-fancybox="gallery" data-caption="Mountain cycling"
+           class="d-block position-relative rounded overflow-hidden">
+          <div class="ratio ratio-4x3">
+            <img src="https://media.istockphoto.com/id/1232568015/photo/young-man-with-mountain-bike-on-seceda-mountain-peak-at-sunrise-puez-odle-trentino-dolomites.webp?a=1&b=1&s=612x612&w=0&k=20&c=pEf24Z1gwvD7_3ifVrW3wh26DApFwAtjeFXzUQHJ4f0="
+                 class="object-fit-cover" alt="Mountain cycling">
+          </div>
+          <span class="position-absolute bottom-0 start-0 w-100 p-2 text-white small bg-dark bg-opacity-50">Mountain cycling</span>
+        </a>
+      </div>
+       <div class="gallery col">
+        <a href="https://images.unsplash.com/photo-1733968516453-14d7dce39b0f?w=600&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=NHwxMjA3fDA%3D"
+           data-fancybox="gallery" data-caption="Mountain running"
+           class="d-block position-relative rounded overflow-hidden">
+          <div class="ratio ratio-4x3">
+            <img src="https://images.unsplash.com/photo-1733968516453-14d7dce39b0f?w=600&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=NHwxMjA3fDA%3D"
+                 class="object-fit-cover" alt="Mountain running">
+          </div>
+          <span class="position-absolute bottom-0 start-0 w-100 p-2 text-white small bg-dark bg-opacity-50">Mountain running</span>
+        </a>
+      </div>
+ <div class=" gallery col">
+        <a href="https://images.unsplash.com/photo-1522163182402-834f871fd851?auto=format&fit=crop&w=1400&q=90"
+           data-fancybox="gallery" data-caption="Climbing life"
+           class="d-block position-relative rounded overflow-hidden">
+          <div class="ratio ratio-4x3">
+            <img src="https://images.unsplash.com/photo-1522163182402-834f871fd851?auto=format&fit=crop&w=900&q=85"
+                 class="object-fit-cover" alt="Rock climber">
+          </div>
+          <span class="position-absolute bottom-0 start-0 w-100 p-2 text-white small bg-dark bg-opacity-50">Climbing life</span>
+        </a>
+      </div>
+
+      <div class="gallery col">
+        <a href="https://images.unsplash.com/photo-1611080402167-ed75bae6df32?q=80&w=1170&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=NHwxMjA3fDA%3D"
+           data-fancybox="gallery" data-caption="Wild landscapes"
+           class="d-block position-relative rounded overflow-hidden">
+          <div class="ratio ratio-4x3">
+            <img src="https://images.unsplash.com/photo-1611080402167-ed75bae6df32?q=80&w=1170&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=NHwxMjA3fDA%3D"
+                 class="object-fit-cover" alt="Mountain landscape">
+          </div>
+          <span class="position-absolute bottom-0 start-0 w-100 p-2 text-white small bg-dark bg-opacity-50">Wild landscapes</span>
+        </a>
+      </div>
+      <div class="gallery col">
+        <a href="https://plus.unsplash.com/premium_photo-1661951632852-9d23c9d4afe1?w=600&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=NHwxMjA3fDA%3D"
+           data-fancybox="gallery" data-caption="Sunset view"
+           class="d-block position-relative rounded overflow-hidden">
+          <div class="ratio ratio-4x3">
+            <img src="https://plus.unsplash.com/premium_photo-1661951632852-9d23c9d4afe1?w=600&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=NHwxMjA3fDA%3D"
+                 class="object-fit-cover" alt=" sunset view">
+          </div>
+          <span class="position-absolute bottom-0 start-0 w-100 p-2 text-white small bg-dark bg-opacity-50">Sunset view</span>
+        </a>
+      </div>
+
+      <div class="gallery col">
+        <a href="https://plus.unsplash.com/premium_photo-1697729996368-5b5c7843113e?w=600&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=NHwxMjA3fDA%3D"
+           data-fancybox="gallery" data-caption="Mountain base camp"
+           class="d-block position-relative rounded overflow-hidden">
+          <div class="ratio ratio-4x3">
+            <img src="https://plus.unsplash.com/premium_photo-1697729996368-5b5c7843113e?w=600&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=NHwxMjA3fDA%3D"
+                 class="object-fit-cover" alt="Mountain base camp">
+          </div>
+          <span class="position-absolute bottom-0 start-0 w-100 p-2 text-white small bg-dark bg-opacity-50">Mountain base camp</span>
+        </a>
+      </div>
+
+     
+
+      <div class="gallery col">
+        <a href="https://plus.unsplash.com/premium_photo-1676140124637-28a5e9da6a1b?w=600&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=NHwxMjA3fDA%3D"
+           data-fancybox="gallery" data-caption="Above the clouds"
+           class="d-block position-relative rounded overflow-hidden">
+          <div class="ratio ratio-4x3">
+            <img src="https://plus.unsplash.com/premium_photo-1676140124637-28a5e9da6a1b?w=600&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=NHwxMjA3fDA%3D"
+                 class="object-fit-cover" alt="Mountain at night">
+          </div>
+          <span class="position-absolute bottom-0 start-0 w-100 p-2 text-white small bg-dark bg-opacity-50">Above the clouds</span>
+        </a>
+      </div>
+       <div class="gallery col">
+        <a href="https://images.unsplash.com/photo-1529482625147-9e202bdf2f9c?w=600&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=NHwxMjA3fDA%3D"
+           data-fancybox="gallery" data-caption="Mountain storm"
+           class="d-block position-relative rounded overflow-hidden">
+          <div class="ratio ratio-4x3">
+            <img src="https://images.unsplash.com/photo-1529482625147-9e202bdf2f9c?w=600&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=NHwxMjA3fDA%3D"
+                 class="object-fit-cover" alt="Mountain storm">
+          </div>
+          <span class="position-absolute bottom-0 start-0 w-100 p-2 text-white small bg-dark bg-opacity-50"> Mountain storm</span>
+        </a>
+      </div>
+
+    </div>
+
+    <div class="video-panel mt-5">
+      <div>
+        <p>WATCH & LEARN</p>
+        <h3>Explore mountaineering in motion</h3>
+        <p>Watch educational climbing and mountain-safety videos from established outdoor channels.</p>
+      </div>
+      <a href="https://www.youtube.com/results?search_query=mountaineering+basics+and+mountain+safety"
+         class="btn mountain-btn">Find videos <i class="fa-brands fa-youtube ms-2"></i></a>
+    </div>
+  </div>
+</section>
+        <!-- LATEST DEVELOPMENTS -->
+        <section class="section-padding " id="updates">
+            <div class="container">
+                <div class="section-heading">
+                    <p class="eyebrow">KEEP LEARNING</p>
+                    <h2 class="section-title">Developments in <span class="mountaineering">mountaineering</span> </h2>
+                    <p class="section-subtitle">Important areas of change and discussion across today's climbing world.
+                    </p>
+                </div>
+                <div class="row g-4">
+                    <div class="col-md-4">
+                        <article class="update-card"><span>TECHNOLOGY</span>
+                            <h3>Smarter navigation tools</h3>
+                            <p>Satellite messengers, GPS devices and digital mapping tools can support route planning
+                                and emergency communication. Carry backup navigation methods.</p>
+                        </article>
+                    </div>
+                    <div class="col-md-4">
+                        <article class="update-card"><span>SAFETY</span>
+                            <h3>Better risk awareness</h3>
+                            <p>Climbing education increasingly emphasizes weather literacy, avalanche awareness,
+                                acclimatization and informed turnaround decisions.</p>
+                        </article>
+                    </div>
+                    <div class="col-md-4">
+                        <article class="update-card"><span>SUSTAINABILITY</span>
+                            <h3>Protecting mountain environments</h3>
+                            <p>Leave No Trace practices, waste management and responsible tourism help reduce the impact
+                                of expeditions on fragile mountain ecosystems.</p>
+                        </article>
+                    </div>
+                </div>
+                <p class="source-note mt-3">For current expedition conditions, closures and technical updates, always
+                    consult official local authorities and recognized climbing organizations.</p>
+            </div>
+        </section>
+
+        <!-- CAMPING -->
+        <section class="section-padding" id="camping">
+            <div class="container">
+                <div class="row g-5">
+                    <div class="col-lg-5">
+                        <p class="eyebrow">BEFORE YOU GO</p>
+                        <h2 class="section-title">General camping <span class="mountaineering"> guidelines</span></h2>
+                        <p class="section-text">A successful camping trip starts long before reaching the campsite. Use
+                            this checklist as a basic reminder, and adapt it to the location and conditions.</p>
+                    </div>
+<img src="https://plus.unsplash.com/premium_photo-1661963012568-60208123f77c?w=600&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=NHwxMjA3fDA%3D" class="img-fluid rounded object-fit:cover "  style="height: 460px; width: 600px;" alt="">
+                </div>
+            </div>
+            </div>
+        </section>
+
+        <!-- CONTACT -->
+        <section class="contact-section" id="contact">
+            <div class="container">
+                <div class="row g-5">
+                    <div class="col-lg-5">
+                        <p class="text-white-50">LET'S CONNECT</p>
+                        <h2>Have a question?<br>Reach out.</h2>
+                        <p>Send us a message about mountaineering, learning resources or this educational portal.</p>
+                        <div class="contact-detail"><i class="fa-solid fa-envelope"></i> hello@alpineascents.example
+                        </div>
+                        <div class="contact-detail"><i class="fa-solid fa-globe"></i> Alpine Ascents · Mountain Learning
+                            Portal</div>
+                    </div>
+                    <div class="col-lg-7">
+                        <form id="contactForm" class="contact-form">
+                            <div class="row g-3">
+                                <div class="col-md-6"><label for="userName">Your name</label><input type="text"
+                                        id="userName" class="form-control" placeholder="Enter your name" required></div>
+                                <div class="col-md-6"><label for="userEmail">Email address</label><input type="email"
+                                        id="userEmail" class="form-control" placeholder="Enter your email" required>
+                                </div>
+                                <div class="col-12"><label for="userSubject">
+                                        <div class="btn-group">
+                                            <button type="button" class="btn mountain-btn dropdown-toggle"
+                                                data-bs-toggle="dropdown" aria-expanded="false">
+                                                Subjects
+                                            </button>
+                                            <ul class="dropdown-menu">
+                                                <li><a class="dropdown-item">Hiking</a></li>
+                                                <li><a class="dropdown-item">Climbing</a></li>
+                                                <li><a class="dropdown-item">Traveling</a></li>
+                                                <li><a class="dropdown-item">Camping</a></li>
+
+                                                <li>
+                                                    <hr class="dropdown-divider">
+                                                </li>
+                                                <li><a class="dropdown-item" href="#">For any info</a></li>
+                                            </ul>
+                                        </div>
+                                    </label><input type="text" id="userSubject" class="form-control"
+                                        placeholder="What is this about?" required></div>
+                                <div class="col-12"><label for="userMessage">Message</label><textarea id="userMessage"
+                                        class="form-control" rows="4" placeholder="Write your message..."
+                                        required></textarea></div>
+                                <div class="col-12 d-flex flex-wrap align-items-center gap-3"><button type="submit"
+                                        class="btn mountain-btn">Send message <i
+                                            class="fa-solid fa-paper-plane ms-2"></i></button></div>
+                            </div>
+                        </form>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- FOOTER -->
+    <footer class="site-footer">
+        <div class="container">
+            <div class="footer-top">
+                <a class="navbar-brand Name" href="#home"><i class="fa-solid fa-mountain-sun me-2"></i>Alpine
+                    <span>Ascents</span></a>
+                <p>Explore with courage. Prepare with care. Leave no trace.</p>
+                <a href="#home" class="back-top">Back to top <i class="fa-solid fa-arrow-up"></i></a>
+            </div>
+            <div class="footer-bottom"><span>© <span id="year"></span> Alpine Ascents. Educational project.</span></div>
+        </div>
+    </footer>
+
+
+    <!-- FANCYBOX JQUERY -->
+<script src="https://cdn.jsdelivr.net/npm/@fancyapps/ui@6.1/dist/fancybox/fancybox.umd.js"></script>
+
+    <!-- JQUERY -->
+    <script src="https://ajax.googleapis.com/ajax/libs/jquery/3.7.1/jquery.min.js"></script>
+
+    <!-- BOOTSTRAP JS -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="script.js"></script>
+</body>
+
+</html>
